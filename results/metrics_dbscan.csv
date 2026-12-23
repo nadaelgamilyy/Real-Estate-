@@ -1,0 +1,2 @@
+algorithm,params,n_clusters,noise_pct,largest_cluster_pct,silhouette,davies_bouldin,calinski_harabasz
+DBSCAN,"{'eps': 1.8, 'metric': 'euclidean', 'min_samples': 20}",4,9.4,48.6,0.138,1.806,1483.564

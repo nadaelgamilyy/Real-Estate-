@@ -1,0 +1,21 @@
+[
+  "Rooms",
+  "Price",
+  "Distance",
+  "Bathroom",
+  "Car",
+  "Landsize",
+  "BuildingArea",
+  "Lattitude",
+  "Longtitude",
+  "Propertycount",
+  "price_per_sqm",
+  "bath_per_room",
+  "Type_t",
+  "Type_u",
+  "Regionname_Northern Metropolitan",
+  "Regionname_Other Victoria",
+  "Regionname_South-Eastern Metropolitan",
+  "Regionname_Southern Metropolitan",
+  "Regionname_Western Metropolitan"
+]

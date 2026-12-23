@@ -1,0 +1,48 @@
+{
+  "num_cols": [
+    "Rooms",
+    "Price",
+    "Distance",
+    "Bathroom",
+    "Car",
+    "Landsize",
+    "BuildingArea",
+    "Lattitude",
+    "Longtitude",
+    "Propertycount",
+    "price_per_sqm",
+    "bath_per_room"
+  ],
+  "cat_cols": [
+    "Type",
+    "Regionname"
+  ],
+  "victoria_map": {
+    "Eastern Victoria": "Other Victoria",
+    "Northern Victoria": "Other Victoria",
+    "Western Victoria": "Other Victoria"
+  },
+  "price_per_sqm_clip": [
+    2826.1513393211985,
+    20687.866927592913
+  ],
+  "random_state": 42,
+  "raw_input_columns": [
+    "Type",
+    "Regionname",
+    "Rooms",
+    "Bathroom",
+    "Car",
+    "Price",
+    "Distance",
+    "Landsize",
+    "BuildingArea",
+    "Lattitude",
+    "Longtitude",
+    "Propertycount"
+  ],
+  "cap_upper": {
+    "BuildingArea": 273.5,
+    "Landsize": 2589.029999999995
+  }
+}
