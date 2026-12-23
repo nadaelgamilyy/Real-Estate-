@@ -1,0 +1,2 @@
+model,best_params,n_clusters,n_noise,silhouette,davies_bouldin,calinski_harabasz,fit_sample_rows,total_rows_labeled,label_extension,tuning_sample_rows,evaluation_rows,used_shared_helper,min_cluster_share_required,selection_cv_silhouette,smallest_cluster_size,largest_cluster_size
+Agglomerative,"{'linkage': 'ward', 'metric': 'euclidean', 'n_clusters': 2, 'n_neighbors': 10}",2,0,0.14617564994827448,2.33615823232483,2152.0528278090633,13529,13529,none (full-data hierarchical fit),1600,13529,False,0.01,0.14876940350844708,5212,8317
