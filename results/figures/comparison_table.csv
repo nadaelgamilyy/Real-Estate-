@@ -1,7 +1,0 @@
-algorithm,best_params,n_clusters,silhouette,davies_bouldin,calinski_harabasz,noise_pct,smallest_share_pct,largest_share_pct,predicts_new,runtime_sec
-K-Means,"{'algorithm': 'lloyd', 'init': 'k-means++', 'max_iter': 300, 'n_clusters': 2, 'n_init': 10}",2,0.16842106048121874,2.039472140742458,2941.447463965057,0.0,46.57746895328208,53.422531046717914,yes,2.02
-DBSCAN,"{'eps': 1.8, 'metric': 'euclidean', 'min_samples': 20}",4,0.13752610757928843,1.8060763470659738,1483.5641327760625,9.395328208160851,2.476345357776464,48.57332939089296,no,2.03
-Agglomerative,"{'linkage': 'ward', 'metric': 'euclidean', 'n_clusters': 2}",2,0.14847506858472265,1.660493079769503,1762.4395785224137,0.0,13.926670609107036,86.07332939089297,no,8.24
-GMM,"{'covariance_type': 'spherical', 'init_params': 'kmeans', 'n_components': 2, 'n_init': 1}",2,0.16137200371177174,2.0724371531011756,2840.2442579534204,0.0,48.905972797161446,51.094027202838554,yes,1.92
-PCA K-Means (bonus),"{'n_components': 6, 'n_clusters': 4, 'n_init': 10}",4,0.1598586730384728,1.8568623376086706,2285.5135569775503,0.0,15.294204612655232,31.955943228858665,yes,2.02
-HDBSCAN (bonus),"{'cluster_selection_method': 'eom', 'min_cluster_size': 300, 'min_samples': 5}",13,0.12509656668120134,1.9912120638208266,983.4891413538327,25.53222945002957,2.387640449438202,14.850680070963925,no,3.31
