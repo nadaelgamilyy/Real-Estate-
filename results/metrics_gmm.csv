@@ -1,0 +1,2 @@
+model,best_params,n_clusters,silhouette,davies_bouldin,calinski_harabasz,noise_pct,smallest_share_pct,largest_share_pct
+GMM,"{'covariance_type': 'spherical', 'init_params': 'kmeans', 'n_components': 2, 'n_init': 1}",2,0.16137200371177174,2.0724371531011756,2840.2442579534204,0.0,48.905972797161446,51.094027202838554
