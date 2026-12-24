@@ -1,0 +1,2 @@
+algorithm,best_params,n_clusters,silhouette,davies_bouldin,calinski_harabasz,noise_pct,smallest_share_pct,largest_share_pct,predicts_new,runtime_sec
+PCA K-Means (K=4),"{'n_components': 6, 'n_clusters': 4, 'n_init': 10}",4,0.1598586730384731,1.8568623376086706,2285.5135569775503,0.0,15.294204612655234,31.955943228858665,yes,0.13
