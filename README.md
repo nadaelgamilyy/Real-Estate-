@@ -161,6 +161,8 @@ models/       fitted scaler, encoder, PCA and parameters
 results/      labels, metrics and figures
 docs/         cleaning decisions
 app/          placeholder (no application yet)
+# Notebooks
+- `02_data_cleaning.ipynb` - data cleaning (Member 2).
 ```
 
 ## Known issues
