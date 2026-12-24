@@ -1,0 +1,3 @@
+cluster,segment,properties,share_%,Price,Rooms,Bathroom,Car,Distance,Landsize,area_recorded,price_per_m2,House_%,Townhouse_%,Unit_%
+0,Compact homes and units,7227,53.4,700000.0,2.0,1.0,1.0,7.8,228.0,97.0,7466.6,52.8,8.0,39.2
+1,Larger family houses,6301,46.6,1280000.0,4.0,2.0,2.0,11.2,605.0,175.0,7464.1,89.0,8.3,2.7
