@@ -1,0 +1,2 @@
+model,best_params,n_clusters,n_noise,silhouette,davies_bouldin,calinski_harabasz
+Agglomerative,"{'linkage': 'ward', 'metric': 'euclidean', 'n_clusters': 2}",2,0,0.1485,1.6605,1762.44
